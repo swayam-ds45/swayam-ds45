@@ -92,7 +92,7 @@ Developed a content-based recommendation engine using Bag-of-Words and cosine si
  
 - 📧 swayamagarwal26@gmail.com
 - 📞 +91 9692338190
-- 🔗 [linkedin.com/in/swayam](https://linkedin.com/in/swayam)
+- 🔗 [linkedin.com/in/swayam](https://www.linkedin.com/in/swayam-agarwal-37377729a/)
 ---
  
 <p align="center">
